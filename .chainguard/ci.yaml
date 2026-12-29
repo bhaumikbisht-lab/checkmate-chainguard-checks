@@ -1,6 +1,5 @@
 version: 1
-environments:
+environment: {}
+checks:
   hello:
-      checks:
-            - run: ls -la
-              
+    script: ls -la
